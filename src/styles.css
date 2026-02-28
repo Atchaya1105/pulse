@@ -1,0 +1,99 @@
+ body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.completed-card {
+  background: #d4edda;
+}
+
+.ongoing-card {
+  background: #fff3cd;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.status.completed {
+  background: #28a745;
+  color: white;
+}
+
+.status.ongoing {
+  background: #ffc107;
+  color: black;
+}
+
+.toggle-btn {
+  margin-bottom: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #0056b3;
+}
+
+.small-btn {
+  margin-left: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  background: #17a2b8;
+  color: white;
+  cursor: pointer;
+}
+
+.small-btn:hover {
+  background: #117a8b;
+}
+
+.item, .task-item {
+  margin-bottom: 6px;
+}
